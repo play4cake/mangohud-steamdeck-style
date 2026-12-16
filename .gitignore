@@ -1,0 +1,11 @@
+# logs and personal copies
+*.csv
+*.old
+*.bak
+*~
+*.sw?
+# editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
