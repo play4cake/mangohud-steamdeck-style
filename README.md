@@ -3,11 +3,12 @@
 <p align="center"><a href="#english">🇬🇧 English</a> · <a href="#russian">🇷🇺 Русский</a></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MangoHud-0.8.4-f2a33a" alt="MangoHud 0.8.4">
-  <img src="https://img.shields.io/badge/style-Steam_Deck-1a9fff?logo=steamdeck&logoColor=white" alt="Steam Deck style">
-  <img src="https://img.shields.io/badge/Linux-desktop-30d475?logo=linux&logoColor=white" alt="Linux desktop">
-  <img src="https://img.shields.io/badge/Vulkan_·_OpenGL_·_Proton-ready-ad64c1" alt="Vulkan, OpenGL, Proton">
-  <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/play4cake/mangohud-steamdeck-style?style=flat-square&amp;color=a99be0&amp;labelColor=231b4a" alt="License: MIT"></a>
+  <img src="docs/badges/mangohud.svg" alt="MangoHud 0.8 or newer">
+  <img src="docs/badges/steam-deck-style.svg" alt="Steam Deck style">
+  <img src="docs/badges/presets.svg" alt="7 presets">
+  <img src="docs/badges/apis.svg" alt="Vulkan, OpenGL, Proton">
+  <img src="docs/badges/linux.svg" alt="Linux desktop">
 </p>
 
 <a id="contents"></a>
@@ -45,6 +46,10 @@ The full bar at the top: FPS, 1% low, frame time with a graph, GPU, VRAM, CPU, R
 
 <img src="docs/normal.png" alt="Normal preset" width="100%">
 
+What every number means and how the colours change:
+
+<p align="center"><img src="docs/bar-explained.png" alt="The normal bar with notes: graphics API, FPS, frame time, 1% low, graph, GPU load, temperature and clock, video memory, CPU, RAM, Proton version, GameMode; colour scales for FPS and load" width="100%"></p>
+
 ### 🤏 Compact
 
 Only the main things: FPS, frame time, load and temperature of GPU and CPU, VRAM and RAM. File: [`compact.conf`](presets/compact.conf)
@@ -60,6 +65,10 @@ Only the main things: FPS, frame time, load and temperature of GPU and CPU, VRAM
 | [`minimal-fps`](presets/minimal-fps.conf) | Only FPS and frame time | <img src="docs/minimal-fps.png" alt="Minimal FPS preset" width="260"> |
 | [`vertical`](presets/vertical.conf) | A panel in the corner, like level 4 on the Deck. Also average FPS | <img src="docs/vertical.png" alt="Vertical preset" width="420"> |
 | [`large-vertical`](presets/large-vertical.conf) | The same panel with big text, for a TV or a stream | <img src="docs/large-vertical.png" alt="Large vertical preset" width="480"> |
+
+All seven side by side:
+
+<p align="center"><img src="docs/presets-compared.png" alt="Table: place on the screen, fields, font size and background of the presets normal, normal-left, small-font, compact, minimal-fps, vertical, large-vertical" width="100%"></p>
 
 The colors tell you when something is wrong. They change smoothly, so in between you see orange or light green:
 
@@ -96,6 +105,8 @@ Just want to try one without copying? Put this in the launch options of one game
 ```
 MANGOHUD_CONFIGFILE=/full/path/to/presets/compact.conf mangohud %command%
 ```
+
+<p align="center"><img src="docs/terminal-install.svg" alt="Terminal (drawing): clone, copy the normal preset, switch to vertical with a numbered backup, try compact without copying" width="90%"></p>
 
 <a id="en-games"></a>
 ## 🕹️ Turn it on in games
@@ -173,6 +184,10 @@ This is a fan-made set of configs. It isn't connected with Valve or the MangoHud
 
 <img src="docs/normal.png" alt="Обычный пресет" width="100%">
 
+Что значит каждое число и как меняются цвета:
+
+<p align="center"><img src="docs/bar-explained.png" alt="Обычная полоска с пояснениями: графический API, FPS, время кадра, 1% low, график, загрузка, температура и частота видеокарты, видеопамять, процессор, RAM, версия Proton, GameMode; шкалы цвета для FPS и загрузки" width="100%"></p>
+
 ### 🤏 Компактный
 
 Только главное: FPS, время кадра, загрузка и температура видеокарты и процессора, видеопамять и оперативная память. Файл: [`compact.conf`](presets/compact.conf)
@@ -188,6 +203,10 @@ This is a fan-made set of configs. It isn't connected with Valve or the MangoHud
 | [`minimal-fps`](presets/minimal-fps.conf) | Только FPS и время кадра | <img src="docs/minimal-fps.png" alt="Пресет только FPS" width="260"> |
 | [`vertical`](presets/vertical.conf) | Панель в углу, как уровень 4 на Deck. Ещё и средний FPS | <img src="docs/vertical.png" alt="Вертикальный пресет" width="420"> |
 | [`large-vertical`](presets/large-vertical.conf) | Та же панель с крупным текстом, для телевизора или стрима | <img src="docs/large-vertical.png" alt="Крупный вертикальный пресет" width="480"> |
+
+Все семь рядом:
+
+<p align="center"><img src="docs/presets-compared.png" alt="Таблица: место на экране, поля, размер шрифта и фон пресетов normal, normal-left, small-font, compact, minimal-fps, vertical, large-vertical" width="100%"></p>
 
 Цвет подсказывает, если что-то не так. Он меняется плавно, поэтому бывают и промежуточные: оранжевый, салатовый:
 
@@ -224,6 +243,8 @@ cp --backup=numbered presets/normal.conf ~/.config/MangoHud/MangoHud.conf
 ```
 MANGOHUD_CONFIGFILE=/полный/путь/к/presets/compact.conf mangohud %command%
 ```
+
+<p align="center"><img src="docs/terminal-install.svg" alt="Терминал (рисунок): клонирование, копирование обычного пресета, переход на vertical с нумерованной копией, проба compact без копирования" width="90%"></p>
 
 <a id="ru-games"></a>
 ## 🕹️ Как включить в играх
