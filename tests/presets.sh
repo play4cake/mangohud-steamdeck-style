@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Every preset: only comments, "option" and "option=value" lines, and no option twice.
+# EN: Every preset: only comments, "option" and "option=value" lines, and no option twice.
+# RU: Каждый набор: только комментарии, строки "option" и "option=value", и ни одного параметра дважды.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 bad=0; n=0
