@@ -3,6 +3,8 @@
 <p align="center"><a href="#english">🇬🇧 English</a> · <a href="#russian">🇷🇺 Русский</a></p>
 
 <p align="center">
+  <a href="https://github.com/play4cake/mangohud-steamdeck-style/releases"><img src="https://img.shields.io/github/v/release/play4cake/mangohud-steamdeck-style?style=flat-square&amp;color=7cc4ff&amp;labelColor=231b4a" alt="Release"></a>
+  <a href="https://github.com/play4cake/mangohud-steamdeck-style/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/play4cake/mangohud-steamdeck-style/ci.yml?branch=main&amp;label=CI&amp;style=flat-square&amp;labelColor=231b4a" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/play4cake/mangohud-steamdeck-style?style=flat-square&amp;color=a99be0&amp;labelColor=231b4a" alt="License: MIT"></a>
   <img src="docs/badges/mangohud.svg" alt="MangoHud 0.8 or newer">
   <img src="docs/badges/steam-deck-style.svg" alt="Steam Deck style">
