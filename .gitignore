@@ -1,10 +1,10 @@
-# logs and personal copies
+# logs and personal copies · журналы и личные копии
 *.csv
 *.old
 *.bak
 *~
 *.sw?
-# editor and OS files
+# editor and OS files · файлы редакторов и системы
 .DS_Store
 Thumbs.db
 .vscode/
